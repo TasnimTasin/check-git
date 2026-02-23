@@ -1,0 +1,21 @@
+.recent-posts .card {
+    border: unset;
+    border-radius: 3px;
+    /* background-color: #fffcef */
+}
+
+.recent-posts .post-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.recent-posts .meta-data {
+    font-size: 18px;
+    color: var(--dark);
+}
+
+.catpic {
+    border-radius: 50%;
+    height: 300px;
+}

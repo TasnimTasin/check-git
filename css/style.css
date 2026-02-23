@@ -1,0 +1,141 @@
+@font-face {
+    font-family: "Heebo", sans-serif;
+    src: url("fonts/Heebo-VariableFont_wght.ttf");
+}
+* {
+    font-family: "Heebo", sans-serif;
+}
+
+::root {
+    --dark: #21243D;
+}
+/* Header styles  */
+.logo{
+    width: 150px;
+    height: 100px;
+}
+.nav-link {
+    font-size: 20px;
+    font-weight: 500;
+}
+.navbar-nav {
+    gap: 25px;
+}
+@media (min-width: 992px) {
+    .mobile-menu {
+        display: none !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar-brand {
+        display: none;
+    }
+}
+
+
+/* Hero styles  */
+.hero h1 {
+    color: var(--dark);
+    font-size: 44px;
+    line-height: 60px;
+    font-weight: 700;
+}
+
+.hero p{
+    color: var(--dark);
+    margin-top: 32px;
+}
+
+.hero a.btn{
+    border-radius: 3px;
+    margin-top: 22px;
+}
+
+@media (max-width: 992px) {
+    .hero img {
+        float: unset !important;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .hero p,
+    .hero h1{
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .hero .hero-content {
+        text-align: center;
+    }
+}
+/* Recent posts Styles  */
+.recent-posts {
+    background-color: #EDF7FA;
+}
+
+.recent-posts .card {
+    border: unset;
+    border-radius: 3px;
+    background-color: rgb(236, 255, 243);
+}
+
+.recent-posts .post-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.recent-posts .meta-data {
+    font-size: 18px;
+    color: var(--dark);
+}
+
+.catpic {
+    border-radius: 50%;
+    height: 300px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+}
+.footer div {
+    margin: 0 auto;
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.featured-works {
+    background-color: rgb(253, 245, 246);
+}
+.card-title {
+    font-weight: 700;
+    margin-top: 15px;
+}
+@media (max-width: 992px) {
+    .hero-content {
+        font-size: 15px;
+    }
+}
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 25px;
+    }
+}
+@media (max-width: 992px) {
+    .recent-posts {
+        font-size: 12px;
+    }
+}
+@media (max-width: 992px) {
+    .recent-posts .post-title {
+        font-size: 20px;
+    }
+}
+@media (max-width: 992px) {
+    .footer {
+        font-size: 10px;
+    }
+}
